@@ -1,0 +1,76 @@
+* {
+margin: 0px;
+padding: 0px;
+box-sizing: border-box;
+}
+
+html,
+body {
+height: 100%;
+width: 100%;
+background: black;
+color: white;
+}
+ main{
+height: 100%;
+width: 100%;
+display: flex;
+}
+
+.side{
+  width: 20%;   
+}
+h1{
+    font-family: "Zeyada", cursive;
+   margin: 0px 34px;
+   padding: 23px 0;
+}
+.side > h4 {
+    padding: 20px 36px;
+    font-size: 16px;
+    font-family: "Smooch Sans", sans-serif;
+    font-weight: 400;
+   
+
+}
+.side i {
+ padding: 0 10px; 
+ font-size: 20px;
+}
+.bottom{
+    position: absolute;
+    bottom: 5px
+}
+.container{
+    height: 100%;
+    width: 50%;
+}
+.status{
+     height: 18%;
+    
+    
+
+}
+.center{
+    height: 82%;
+    padding: 0 20%;
+}
+.center i {
+    position: relative ;
+    top :50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    color: red;
+    font-size: 60px;
+    display: none;
+}
+.card{
+    height: 100%;
+    width: 100%;
+    background-color: seagreen;
+}
+.card img{
+    padding: 0 10%;
+    width: 100%;
+    object-fit: cover;
+}
